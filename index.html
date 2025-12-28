@@ -1,116 +1,84 @@
 <!DOCTYPE html>
 <html lang="ms">
 <head>
-  <meta charset="UTF-8">
-  <title>FA SMART TRADING</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <style>
-    body {
-      margin: 0;
-      font-family: 'Segoe UI', Arial, sans-serif;
-      background: #f4f6f8;
-      color: #333;
-    }
-    header {
-      background: linear-gradient(135deg, #0f4c81, #1e6fa3);
-      color: white;
-      padding: 60px 20px;
-      text-align: center;
-    }
-    header h1 {
-      margin: 0;
-      font-size: 36px;
-      letter-spacing: 2px;
-    }
-    header p {
-      margin-top: 10px;
-      font-size: 18px;
-      opacity: 0.9;
-    }
-    section {
-      max-width: 900px;
-      margin: auto;
-      padding: 40px 20px;
-    }
-    .card {
-      background: white;
-      border-radius: 10px;
-      padding: 30px;
-      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
-      margin-bottom: 30px;
-    }
-    .card h2 {
-      color: #0f4c81;
-      margin-top: 0;
-    }
-    .info-list {
-      list-style: none;
-      padding: 0;
-    }
-    .info-list li {
-      padding: 8px 0;
-      border-bottom: 1px solid #eee;
-    }
-    .contact {
-      text-align: center;
-    }
-    .contact a {
-      display: inline-block;
-      margin-top: 15px;
-      padding: 12px 25px;
-      background: #25D366;
-      color: white;
-      text-decoration: none;
-      border-radius: 30px;
-      font-weight: bold;
-    }
-    footer {
-      text-align: center;
-      padding: 20px;
-      background: #e9ecef;
-      font-size: 14px;
-      color: #666;
-    }
-  </style>
+<meta charset="UTF-8">
+<title>FA SMART TRADING</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:#f4f6f8;color:#333}
+nav{position:sticky;top:0;background:#0f4c81;padding:10px 20px;z-index:100}
+nav a{color:#fff;text-decoration:none;margin-right:15px;font-weight:500}
+nav a:hover{text-decoration:underline}
+header{background:linear-gradient(135deg,#0f4c81,#1e6fa3);color:#fff;padding:70px 20px;text-align:center}
+section{max-width:1000px;margin:auto;padding:60px 20px}
+.card{background:#fff;padding:35px;border-radius:12px;box-shadow:0 10px 25px rgba(0,0,0,.08);margin-bottom:40px}
+h2{color:#0f4c81;margin-top:0}
+ul{padding-left:20px}
+.contact{text-align:center}
+.contact a{background:#25D366;color:#fff;padding:14px 30px;border-radius:30px;text-decoration:none;font-weight:bold}
+footer{text-align:center;background:#e9ecef;padding:20px;color:#666}
+</style>
 </head>
+
 <body>
 
-<header>
+<nav>
+  <a href="#home">Home</a>
+  <a href="#profil">Profil</a>
+  <a href="#servis">Servis</a>
+  <a href="#pendaftaran">Pendaftaran</a>
+  <a href="#hubungi">Hubungi</a>
+</nav>
+
+<header id="home">
   <h1>FA SMART TRADING</h1>
   <p>Pembekal & Kontraktor Bumiputera</p>
 </header>
 
-<section>
+<section id="profil">
   <div class="card">
     <h2>Profil Syarikat</h2>
     <p>
-      FA SMART TRADING merupakan syarikat Bumiputera yang beroperasi di Alor Setar, Kedah.
-      Kami membekalkan pelbagai keperluan pejabat, bahan binaan dan peralatan bengkel
-      untuk sektor kerajaan dan swasta.
+      FA SMART TRADING merupakan syarikat Bumiputera yang beroperasi di Alor Setar, Kedah
+      dan fokus kepada bekalan alatan pejabat, bahan binaan serta peralatan bengkel.
     </p>
   </div>
+</section>
 
+<section id="servis">
   <div class="card">
-    <h2>Maklumat Pendaftaran</h2>
-    <ul class="info-list">
-      <li><strong>Status:</strong> Syarikat Bumiputera</li>
-      <li><strong>MOF:</strong> Berdaftar & TCC Patuh</li>
-      <li><strong>CIDB:</strong> G1 (Bangunan, Kejuruteraan Awam, Mekanikal & Elektrikal)</li>
-      <li><strong>Kawasan Operasi:</strong> Kedah Utara & Perlis</li>
+    <h2>Skop Perkhidmatan</h2>
+    <ul>
+      <li>Bekalan Alatan Pejabat & Alat Tulis</li>
+      <li>Bahan Binaan & Perkakasan</li>
+      <li>Peralatan Bengkel & Mekanikal</li>
+      <li>Kerja Kontraktor (G1)</li>
     </ul>
   </div>
+</section>
 
+<section id="pendaftaran">
+  <div class="card">
+    <h2>Maklumat Pendaftaran</h2>
+    <ul>
+      <li>Status: Bumiputera</li>
+      <li>MOF: Berdaftar & TCC Patuh</li>
+      <li>CIDB: G1 (B, CE, ME)</li>
+      <li>Kawasan Operasi: Kedah Utara & Perlis</li>
+    </ul>
+  </div>
+</section>
+
+<section id="hubungi">
   <div class="card contact">
     <h2>Hubungi Kami</h2>
-    <p><strong>Telefon / WhatsApp:</strong><br>019-462 3856</p>
-    <a href="https://wa.me/60194623856" target="_blank">
-      WhatsApp Sekarang
-    </a>
+    <p>Telefon / WhatsApp<br><strong>019-462 3856</strong></p>
+    <a href="https://wa.me/60194623856" target="_blank">WhatsApp Sekarang</a>
   </div>
 </section>
 
 <footer>
-  © 2025 FA SMART TRADING. All Rights Reserved.
+© 2025 FA SMART TRADING
 </footer>
 
 </body>
